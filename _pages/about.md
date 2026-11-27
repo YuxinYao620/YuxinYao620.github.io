@@ -21,7 +21,7 @@ I am currently seeking for collaborations on project in these fields. Please con
 
 <style>
 .project-pub { display: flex; gap: 1rem; margin-bottom: 2rem; align-items: flex-start; }
-.project-pub img { width: 160px; min-width: 160px; height: 100px; object-fit: cover; border-radius: 4px; }
+.project-pub img, .project-pub video { width: 160px; min-width: 160px; height: 100px; object-fit: cover; border-radius: 4px; }
 .project-pub .body { flex: 1; }
 .project-pub .title { margin: 0 0 0.25rem 0; font-size: 1.1rem; }
 .project-pub .title a { color: #0066cc; }
@@ -43,13 +43,16 @@ I am currently seeking for collaborations on project in these fields. Please con
 </div>
 
 <div class="project-pub">
-  <img src="../files/litereality-agent.jpg" alt="A captured office compared with its LiteReality-Agent reconstruction" />
+  <video controls muted playsinline preload="none" poster="../files/litereality-agent.jpg" aria-label="LiteReality-Agent reconstruction teaser">
+    <source src="https://zheninghuang.github.io/images/litereality_agent.mp4" type="video/mp4" />
+    <a href="https://zheninghuang.github.io/images/litereality_agent.mp4">Watch the LiteReality-Agent teaser</a>
+  </video>
   <div class="body">
     <h3 class="title"><a href="https://litereality.github.io/agent/">LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction</a></h3>
     <p class="meta">Zhening Huang*, Yueyan Li*, Johnathan Chiu*, Xiaoyang Lyu, Matt Zhou, Yuxin Yao, Joan Lasenby, Shangzhe Wu</p>
     <p class="meta">arXiv, 2026</p>
-    <p class="links"><a href="https://litereality.github.io/agent/">Project Page</a> / <a href="https://arxiv.org/abs/2610.01863">Paper</a> / <a href="https://github.com/LiteReality/LiteReality-Agent">GitHub</a></p>
-    <p class="tldr"><strong>TLDR:</strong> A coding agent turns an RGB-D room scan into an editable Blender script that reconstructs the room, including articulated objects you can interact with.</p>
+    <p class="links"><a href="https://litereality.github.io/agent/">Project Page</a> / <a href="https://arxiv.org/abs/2610.01863">Paper</a> / <a href="https://litereality.github.io/agent/vr/office-elliott-qc.html">Interactive Viewer</a> / <a href="https://apps.apple.com/gb/app/litereality/id6774158260">Scanner App</a> / <a href="https://github.com/LiteReality/LiteReality-Agent">GitHub</a> / <a href="https://litereality.github.io/agent/litereality-agent-post/">Blog</a></p>
+    <p class="tldr"><strong>TLDR:</strong> Starting with an iOS LiDAR scan, a coding agent writes an editable Python model of the room. It renders the scene and checks it against the scan as it refines the geometry, materials, and moving parts.</p>
   </div>
 </div>
 
