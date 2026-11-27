@@ -10,12 +10,21 @@ redirect_from:
 
 <!-- This is the front page of a website that is powered by the [academicpages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the respository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. You can fork [this repository](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and markdown files, add your own PDFs and other content, and have your own site for free, with no ads! An older version of this template powers my own personal website at [stuartgeiger.com](http://stuartgeiger.com), which uses [this Github repository](https://github.com/staeiou/staeiou.github.io). -->
 
-Welcome to my website. I am Yuxin Yao, a 3rd Year PhD student in Information Engineering at University of Cambridge, supervised by Prof. Joan Lasenby. I am currently work with Elliott(Shangzhe) Wu. 
-I obtained my Master of Engineering degree integrated with my bachelor at University College London. 
+I’m Yuxin Yao, a PhD student in Information Engineering at the University of Cambridge. I’m supervised by Professor Joan Lasenby and also work with Elliott (Shangzhe) Wu. I previously earned an MEng in Mathematical Computation at University College London.
 
-My current research focus on world modelling and dynamical 3D reconstruction for simulation, specifically involving prior from large foudation models into embodied AI agents. 
+My research focuses on 3D generation, articulation modelling, and 3D reconstruction. I’m also exploring research opportunities in agentic robot policies and world models.
 
-I am currently seeking for collaborations on project in these fields. Please contact me if you are interested!
+I welcome collaborations in these areas.
+
+## Work Experience
+
+**Applied Intuition** · Incoming Machine Learning Research Intern  
+Sunnyvale, California · November 2026 – March 2027
+
+**Epic Games** · Machine Learning Engineer  
+London, UK · May – December 2025
+
+I built a YOLO-World pipeline to detect potential IP infringement and evaluated our detection system on more than 100,000 images. Using vLLM and distributed processing, I cut inference time from 13 hours to 30 minutes. I also designed data curation and Gemini 2.5 fine-tuning pipelines for procedural scene generation in Unreal Engine.
 
 ## Project Experience
 
@@ -32,13 +41,10 @@ I am currently seeking for collaborations on project in these fields. Please con
 </style>
 
 <div class="project-pub">
-  <video controls muted playsinline preload="none" poster="../files/particulatev2.gif" aria-label="Instruct-Particulate project overview">
-    <source src="https://instruct-particulate.github.io/webpage/hero/landing_video.mp4" type="video/mp4" />
-    <a href="https://instruct-particulate.github.io/webpage/hero/landing_video.mp4">Watch the Instruct-Particulate overview</a>
-  </video>
+  <img src="../files/particulatev2.gif" alt="Instruct-Particulate articulated objects" />
   <div class="body">
     <h3 class="title"><a href="https://instruct-particulate.github.io/">Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control </a></h3>
-    <p class="meta"> Ruining Li*, Yuxin Yao*, Matt Zhou, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi </p>
+    <p class="meta"> Ruining Li*, <strong>Yuxin Yao*</strong>, Matt Zhou, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi </p>
     <p class="meta">NeurIPS 2026</p>
     <p class="links"><a href="https://instruct-particulate.github.io/">Project Page</a> / <a href="https://arxiv.org/abs/2606.14699">Paper</a> / <a href="https://huggingface.co/spaces/rayli/instruct-particulate">Try the Demo</a> / <a href="https://instruct-particulate.github.io/gallery/">3D Gallery</a></p>
     <p class="tldr"><strong>TLDR:</strong> Given a static 3D mesh, Instruct-Particulate predicts its moving parts and how they rotate or slide. Users can guide the prediction with part descriptions, joint types, and optional 3D points. Paired with an image-to-3D generator, it produces articulated objects for Isaac Sim and MuJoCo.</p>
@@ -46,13 +52,10 @@ I am currently seeking for collaborations on project in these fields. Please con
 </div>
 
 <div class="project-pub">
-  <video controls muted playsinline preload="none" poster="../files/litereality-agent.jpg" aria-label="LiteReality-Agent reconstruction teaser">
-    <source src="https://zheninghuang.github.io/images/litereality_agent.mp4" type="video/mp4" />
-    <a href="https://zheninghuang.github.io/images/litereality_agent.mp4">Watch the LiteReality-Agent teaser</a>
-  </video>
+  <img src="../files/litereality-agent.gif" alt="LiteReality-Agent indoor reconstruction" />
   <div class="body">
     <h3 class="title"><a href="https://litereality.github.io/agent/">LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction</a></h3>
-    <p class="meta">Zhening Huang*, Yueyan Li*, Johnathan Chiu*, Xiaoyang Lyu, Matt Zhou, Yuxin Yao, Joan Lasenby, Shangzhe Wu</p>
+    <p class="meta">Zhening Huang*, Yueyan Li*, Johnathan Chiu*, Xiaoyang Lyu, Matt Zhou, <strong>Yuxin Yao</strong>, Joan Lasenby, Shangzhe Wu</p>
     <p class="meta">arXiv, 2026</p>
     <p class="links"><a href="https://litereality.github.io/agent/">Project Page</a> / <a href="https://arxiv.org/abs/2610.01863">Paper</a> / <a href="https://litereality.github.io/agent/vr/office-elliott-qc.html">Interactive Viewer</a> / <a href="https://apps.apple.com/gb/app/litereality/id6774158260">Scanner App</a> / <a href="https://github.com/LiteReality/LiteReality-Agent">GitHub</a> / <a href="https://litereality.github.io/agent/litereality-agent-post/">Blog</a></p>
     <p class="tldr"><strong>TLDR:</strong> Starting with an iOS LiDAR scan, a coding agent writes an editable Python model of the room. It renders the scene and checks it against the scan as it refines the geometry, materials, and moving parts.</p>
@@ -63,7 +66,7 @@ I am currently seeking for collaborations on project in these fields. Please con
   <img src="../files/particulate.gif" alt="Particulate: Feed-Forward 3D Object Articulation" />
   <div class="body">
     <h3 class="title"><a href="https://arxiv.org/abs/2512.11798">Particulate: Feed-Forward 3D Object Articulation </a></h3>
-    <p class="meta"> Ruining Li*, Yuxin Yao*, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi </p>
+    <p class="meta"> Ruining Li*, <strong>Yuxin Yao*</strong>, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi </p>
     <p class="meta"> CVPR 2026 In Proceeding</p>
     <p class="links"><a href="https://ruiningli.com/particulate">Project Page</a> / <a href="https://arxiv.org/abs/2512.11798">Paper</a> / <a href="https://github.com/RuiningLi/particulate">GitHub</a> / <a href="https://huggingface.co/spaces/rayli/particulate">HuggingFace</a></p>
     <p class="tldr"><strong>TLDR:</strong> Particulate is a feed-forward approach that, given a single static 3D mesh of an everyday object, directly infers all attributes of the underlying articulated structure, including its 3D parts, kinematic structure, and motion constraints.</p>
@@ -74,7 +77,7 @@ I am currently seeking for collaborations on project in these fields. Please con
   <img src="../files/smallgs.jpg" alt="Gaussian Splatting Camera Pose" />
   <div class="body">
     <h3 class="title"><a href="https://arxiv.org/pdf/2504.17810">Gaussian Splatting based Camera Pose Estimation </a></h3>
-    <p class="meta"> Yuxin Yao, Yan Zhang, Zhening Huang, Joan Lasenby </p>
+    <p class="meta"> <strong>Yuxin Yao</strong>, Yan Zhang, Zhening Huang, Joan Lasenby </p>
     <p class="meta"> CVPR workshop 2025</p>
     <p class="links"><a href="https://yuxinyao620.github.io/SmallGS/">Project Page</a> / <a href="https://arxiv.org/pdf/2504.17810">Paper</a> / <a href="https://github.com/YuxinYao620/SmallGS-release">GitHub</a></p>
     <p class="tldr"><strong>TLDR:</strong> SmallGS processes a dynamic video with small baseline to obtain the camera poses. It leverages Gaussian splatting to optimize camera poses while mitigating dynamic object interference via predicted semantic masks. It does not rely on 3D alignments or triangulation, alleviating the instability in camera pose estimation caused by limited parallax and weak geometric constraints.</p>
@@ -85,7 +88,7 @@ I am currently seeking for collaborations on project in these fields. Please con
   <img src="../files/autokeyframe.jpg" alt="AutoKeyframe: Autoregressive Keyframe Generation for Human Motion Synthesis and Editing" />
   <div class="body">
     <h3 class="title"><a href="https://dl.acm.org/doi/10.1145/3721238.3730664">AutoKeyframe: Autoregressive Keyframe Generation for Human Motion Synthesis and Editing </a></h3>
-    <p class="meta"> Bowen Zheng, Ke Chen, Yuxin Yao, Zijiao Zeng, Xinwei Jiang, He Wang, Joan Lasenby, Xiaogang Jin </p>
+    <p class="meta"> Bowen Zheng, Ke Chen, <strong>Yuxin Yao</strong>, Zijiao Zeng, Xinwei Jiang, He Wang, Joan Lasenby, Xiaogang Jin </p>
     <p class="meta"> ACM SIGGRAPH 2025</p>
     <p class="links"> <a href="https://dl.acm.org/doi/10.1145/3721238.3730664">Paper</a> / <a href="https://dl.acm.org/doi/10.1145/3721238.3730664">GitHub</a></p>
     <p class="tldr"><strong>TLDR:</strong> AutoKeyFrame presents a novel framework designed to automate human motion generation while retaining precise artistic control. Unlike methods that generate full sequences at once, this approach generates keyframes (critical poses) sequentially based on a user-defined path (root trajectory) and action labels, which are then connected using motion in-betweening methods.</p>
@@ -96,7 +99,7 @@ I am currently seeking for collaborations on project in these fields. Please con
   <img src="../files/CGATr-protein.png" alt="CGATr protein structure prediction" />
   <div class="body">
     <h3 class="title"><a href="#">Simplifying and Generalising Equivariant Geometric Algebra Networks</a></h3>
-    <p class="meta"> Yuxin Yao, Christian Hockey, Joan Lasenby</p>
+    <p class="meta"> <strong>Yuxin Yao</strong>, Christian Hockey, Joan Lasenby</p>
     <p class="meta">9th Conference on Applied Geometric Algebras in Computer Science and Engineering (Amsterdam, NL). </p>
     <p class="links"><a href="#">Paper</a></p>
     <p class="tldr"><strong>TLDR:</strong> Developed CGATr, a simplified and generalised equivariant Geometric Algebra Transformer with a generalised signature. Applied it to protein structure prediction, N-body dynamics, and camera pose estimation, demonstrating strong potential for geometric deep learning.</p>
@@ -125,7 +128,7 @@ I am currently seeking for collaborations on project in these fields. Please con
 
 ---
 
-### For more previous projects and detailed description, please check my [CV](../files/YuxinYaoCV6.pdf)
+### [Download my CV (PDF)](../files/YuxinYao.pdf)
 ---
 
 
