@@ -16,16 +16,6 @@ My research focuses on 3D generation, articulation modelling, and 3D reconstruct
 
 I welcome collaborations in these areas.
 
-## Work Experience
-
-**Applied Intuition** · Incoming Machine Learning Research Intern  
-Sunnyvale, California · November 2026 – March 2027
-
-**Epic Games** · Machine Learning Engineer  
-London, UK · May – December 2025
-
-I built a YOLO-World pipeline to detect potential IP infringement and evaluated our detection system on more than 100,000 images. Using vLLM and distributed processing, I cut inference time from 13 hours to 30 minutes. I also designed data curation and Gemini 2.5 fine-tuning pipelines for procedural scene generation in Unreal Engine.
-
 ## Project Experience
 
 <style>
@@ -38,6 +28,16 @@ I built a YOLO-World pipeline to detect potential IP infringement and evaluated 
 .project-pub .links { margin: 0.25rem 0; font-size: 0.9rem; }
 .project-pub .links a { color: #0066cc; margin-right: 0.5rem; }
 .project-pub .tldr { margin: 0.5rem 0 0 0; font-size: 0.95rem; }
+.work-row { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1rem; padding: 1rem 0; }
+.work-row + .work-row { border-top: 1px solid #ddd; }
+.work-row .work-date { font-size: .85rem; color: #58616a; }
+.work-row h3 { margin: 0; font-size: 1.05rem; }
+.work-row .work-role { margin: .15rem 0 0; font-size: .93rem; }
+.work-row .work-detail { margin: .55rem 0 0; font-size: .93rem; }
+@media (max-width: 600px) {
+  .work-row { grid-template-columns: 1fr; gap: .2rem; }
+  .project-pub { flex-direction: column; gap: .55rem; }
+}
 </style>
 
 <div class="project-pub">
@@ -126,13 +126,21 @@ I built a YOLO-World pipeline to detect potential IP infringement and evaluated 
   </div>
 </div>
 
----
+## Work Experience
 
-### [Download my CV (PDF)](../files/YuxinYao.pdf)
----
+<div class="work-row">
+  <div class="work-date">Nov 2026 – Mar 2027<br />Sunnyvale, CA</div>
+  <div><h3>Applied Intuition</h3><p class="work-role">Incoming Machine Learning Research Intern</p></div>
+</div>
+<div class="work-row">
+  <div class="work-date">May – Dec 2025<br />London, UK</div>
+  <div><h3>Epic Games</h3><p class="work-role">Machine Learning Engineer</p>
+  <p class="work-detail">Built a YOLO-World pipeline for IP detection and evaluated it on 100,000+ images. Cut inference time from 13 hours to 30 minutes with distributed processing. Designed a Gemini 2.5 fine-tuning pipeline for procedural scene generation in Unreal Engine.</p></div>
+</div>
 
+[Download my CV (PDF)](../files/YuxinYao.pdf)
 
-## Publication
+## Publications
 
 - Li, R.\*, **Yao, Y.\***, Zhou, M., Zheng, C., Rupprecht, C., Lasenby, J., Wu, S., & Vedaldi, A. (2026). [Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](https://arxiv.org/abs/2606.14699). NeurIPS 2026.
 
