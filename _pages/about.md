@@ -32,13 +32,16 @@ I am currently seeking for collaborations on project in these fields. Please con
 </style>
 
 <div class="project-pub">
-  <img src="../files/particulatev2.gif" alt="Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control" />
+  <video controls muted playsinline preload="none" poster="../files/particulatev2.gif" aria-label="Instruct-Particulate project overview">
+    <source src="https://instruct-particulate.github.io/webpage/hero/landing_video.mp4" type="video/mp4" />
+    <a href="https://instruct-particulate.github.io/webpage/hero/landing_video.mp4">Watch the Instruct-Particulate overview</a>
+  </video>
   <div class="body">
     <h3 class="title"><a href="https://instruct-particulate.github.io/">Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control </a></h3>
     <p class="meta"> Ruining Li*, Yuxin Yao*, Matt Zhou, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi </p>
     <p class="meta">NeurIPS 2026</p>
-    <p class="links"><a href="https://instruct-particulate.github.io/">Project Page</a> / <a href="https://arxiv.org/abs/2606.14699">Paper</a> / <a href="https://huggingface.co/spaces/rayli/instruct-particulate">HuggingFace</a></p>
-    <p class="tldr"><strong>TLDR:</strong> Instruct-Particulate predicts which parts of a static 3D mesh move and how they connect. Text descriptions, joint constraints, and 3D point prompts let users steer the result.</p>
+    <p class="links"><a href="https://instruct-particulate.github.io/">Project Page</a> / <a href="https://arxiv.org/abs/2606.14699">Paper</a> / <a href="https://huggingface.co/spaces/rayli/instruct-particulate">Try the Demo</a> / <a href="https://instruct-particulate.github.io/gallery/">3D Gallery</a></p>
+    <p class="tldr"><strong>TLDR:</strong> Given a static 3D mesh, Instruct-Particulate predicts its moving parts and how they rotate or slide. Users can guide the prediction with part descriptions, joint types, and optional 3D points. Paired with an image-to-3D generator, it produces articulated objects for Isaac Sim and MuJoCo.</p>
   </div>
 </div>
 
