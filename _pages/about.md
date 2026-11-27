@@ -36,9 +36,20 @@ I am currently seeking for collaborations on project in these fields. Please con
   <div class="body">
     <h3 class="title"><a href="https://instruct-particulate.github.io/">Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control </a></h3>
     <p class="meta"> Ruining Li*, Yuxin Yao*, Matt Zhou, Chuanxia Zheng, Christian Rupprecht, Joan Lasenby, Shangzhe Wu, Andrea Vedaldi </p>
-    <p class="meta"> CVPR 2026 In Proceeding</p>
+    <p class="meta">NeurIPS 2026</p>
     <p class="links"><a href="https://instruct-particulate.github.io/">Project Page</a> / <a href="https://arxiv.org/abs/2606.14699">Paper</a> / <a href="https://huggingface.co/spaces/rayli/instruct-particulate">HuggingFace</a></p>
-    <p class="tldr"><strong>TLDR:</strong> A promptable feed-forward model for converting static 3D meshes, including generated assets, into articulated objects by predicting part segmentation, kinematic structure, and joint motion parameters.</p>
+    <p class="tldr"><strong>TLDR:</strong> Instruct-Particulate predicts which parts of a static 3D mesh move and how they connect. Text descriptions, joint constraints, and 3D point prompts let users steer the result.</p>
+  </div>
+</div>
+
+<div class="project-pub">
+  <img src="../files/litereality-agent.jpg" alt="A captured office compared with its LiteReality-Agent reconstruction" />
+  <div class="body">
+    <h3 class="title"><a href="https://litereality.github.io/agent/">LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction</a></h3>
+    <p class="meta">Zhening Huang*, Yueyan Li*, Johnathan Chiu*, Xiaoyang Lyu, Matt Zhou, Yuxin Yao, Joan Lasenby, Shangzhe Wu</p>
+    <p class="meta">arXiv, 2026</p>
+    <p class="links"><a href="https://litereality.github.io/agent/">Project Page</a> / <a href="https://arxiv.org/abs/2610.01863">Paper</a> / <a href="https://github.com/LiteReality/LiteReality-Agent">GitHub</a></p>
+    <p class="tldr"><strong>TLDR:</strong> A coding agent turns an RGB-D room scan into an editable Blender script that reconstructs the room, including articulated objects you can interact with.</p>
   </div>
 </div>
 
@@ -114,7 +125,9 @@ I am currently seeking for collaborations on project in these fields. Please con
 
 ## Publication
 
-- Li, R.*, **Yao, Y.\***, Zhou, M., Zheng, C., Rupprecht, C., Lasenby, J., ... & Vedaldi, A. (2026). Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control. arXiv preprint arXiv:2606.14699.
+- Li, R.\*, **Yao, Y.\***, Zhou, M., Zheng, C., Rupprecht, C., Lasenby, J., Wu, S., & Vedaldi, A. (2026). [Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](https://arxiv.org/abs/2606.14699). NeurIPS 2026.
+
+- Huang, Z.\*, Li, Y.\*, Chiu, J.\*, Lyu, X., Zhou, M., **Yao, Y.**, Lasenby, J., & Wu, S. (2026). [LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction](https://arxiv.org/abs/2610.01863). arXiv:2610.01863.
 
 - Li, R.*, **Yao, Y.\***, Zheng, C., Rupprecht, C., Lasenby, J., Wu, S., & Vedaldi, A. (2026). Particulate: Feed-forward 3d object articulation. CVPR 2026.
 
